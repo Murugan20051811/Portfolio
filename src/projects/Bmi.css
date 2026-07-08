@@ -1,0 +1,87 @@
+body{
+    background-image: url('/react-app/src/portfolio/css/IMG2.jpg');
+    background-color: aqua;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+#root{
+    width: 800px;
+    height: 600px;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+}
+#a2{
+    background-color: greenyellow;
+}
+#A1{
+     width: 800px;
+    height: 600px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+#a3{
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    font-size: xx-large;
+    color: blue;
+}
+#a1{
+    display: inline;
+    float: left;
+    width: auto;
+}
+img{
+    width: 300px;
+    height: 374px;
+}
+label{
+    font-family: 'Courier New', Courier, monospace;
+    color: darkviolet;
+    font-weight: bolder;
+    font-size: large;
+}
+input{
+    margin-left: 15px;
+    padding: 5px;
+    background-color: rgb(144, 220, 22);
+}
+input::placeholder{
+    color: rgb(243, 12, 12);
+    font-family: cursive;
+    opacity: 0.5;
+}
+input::after{
+    color: aqua;
+}
+input:hover{
+    opacity: 0.8;
+}
+#b1{
+    background-color: blue;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    padding: 8px;
+}
+#a7{
+    background-color: aquamarine;
+    opacity: 0.7;
+}
+#a8{
+    color: blue;
+    font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+    font-weight: lighter;
+    font-size: medium;
+}
+#a9{
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    font-weight: lighter;
+}
+#error{
+    color: red;
+    font-style: italic;
+    font-family: 'Times New Roman', Times, serif;
+}

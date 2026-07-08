@@ -1,0 +1,29 @@
+{
+    "cs":
+[
+  {
+    "id" :1 ,
+    "img" :"http://localhost:3000/assets/dhonivirat.jpg",
+    "name" :"dhoni", 
+    "age":43
+  },
+  {
+    "id" :2 ,
+    "img" :"http://localhost:3000/cs/assets/dhonivirat.jpg", 
+    "name" :"virat", 
+    "age":38
+  },
+  {
+    "id" :3 ,
+    "img" :"http://localhost:3000/cs/assets/dhonivirat.jpg" , 
+    "name" :"raina", 
+    "age":40
+  },
+  {
+    "id" :4 ,"img" :"http://localhost:3000/cs/assets/dhonivirat.jpg" , "name" :"jedeja" , "age" :38
+  },
+  {
+    "id" :5 ,"img" :"http://localhost:3000/cs/assets/dhonivirat.jpg"  , "name" :"raina", "age":40
+  }
+]
+}
