@@ -17,7 +17,7 @@ const Experience = () => {
             <li>Programming in Java - NPTEL <a href="https://drive.google.com/file/d/1ep97DWfS2t2B0dtl7jIo8wSsZCYjw-AE/view?usp=sharing" target="_blank" rel="noopener noreferrer">(NPTEL26CS36S768200195)</a></li>
             <li>DSA using Java - GUVI HCL <a href="#" target="_blank" rel="noopener noreferrer">()</a></li>
             <li>Core Java & SQL -Anudhip Foundation <a href="#" target="_blank" rel="noopener noreferrer">()</a></li>
-            <li>Java Full-Stack Development - AICTE EduSkills Virtual Internship (10 week) <a href="https://drive.google.com/file/d/1_uxXy9JDy07SWrhdI2ciohTviCMCPZj5/view?usp=sharing" target="_blank" rel="noopener noreferrer">(C15Y202603M031291691)</a></li>
+            <li>Java Full-Stack Development - AICTE EduSkills Virtual Internship (10 week) <a href="https://docs.google.com/document/d/18ZzDOeS0Bjk0aRteOizd-NloWAzjtXMbQMXyb7_V5bI/edit?usp=sharing" target="_blank" rel="noopener noreferrer">(C15Y202603M031291691)</a></li>
             <li>Python 101 for Data Science - IBM <a href="https://courses.cognitiveclass.ai/certificates/cb4a083cd7a54b4a8808f0bc6b7d6297" target="_blank" rel="noopener noreferrer">(PY0101EN)</a></li>
             <li>Cybersecurity - TECH MAHINDRA FOUNDATION <a href="https://api-fe.skillindiadigital.gov.in/api/registry-course/getCertificatePresignedUrl/2024011455951629-9390e20a-9cac-48f7-9fb4-35eddca4aeae" target="_blank" rel="noopener noreferrer">(TMCYBERSECURITY)</a></li>
             <li>Mastering Figma: Beginner to Expert UI/UX Design - GUVI HCL <a href="https://www.guvi.in/certificate?id=067ip7BAd01w58E1P0" target="_blank" rel="noopener noreferrer">(067ip7BAd01w58E1P0)</a></li>
