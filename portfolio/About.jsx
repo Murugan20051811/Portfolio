@@ -24,7 +24,7 @@ export const About = () => {
             <p>College : Mailam Engineering College (Anna University), Villupuram</p>
             <p>Email : saranmurugan69@gmail.com</p>
           </div>
-          <a id='b6' href="https://docs.google.com/document/d/1zDOafkF6lnyCJvgwl3U-d-TmkkxmTvOs/edit?usp=sharing&ouid=101515573501631006582&rtpof=true&sd=true" target='_blank' rel="noopener noreferrer" className="btn-download">Download Resume</a>
+          <a id='b6' href="https://drive.google.com/file/d/1PRTE1Pc-gYSpYmelht_MTgFzYta7oiC5/view?usp=sharing" target='_blank' rel="noopener noreferrer" className="btn-download">Download Resume</a>
         </div>
       </div>
     </div>
