@@ -1,4 +1,5 @@
 import React, { useEffect, useState } from 'react';
+import { FaBars, FaTimes } from 'react-icons/fa';
 
 const navItems = [
   { id: 'a1', label: 'HOME' },
@@ -9,11 +10,12 @@ const navItems = [
   { id: 'footer', label: 'CONTACT' },
 ];
 
-const scrollToId = (id, setUserClicked, setActive) => (e) => {
+const scrollToId = (id, setUserClicked, setActive, setIsOpen) => (e) => {
   e.preventDefault();
   // mark that the user explicitly clicked — keep active until another click
   setUserClicked(true);
   setActive(id);
+  if (setIsOpen) setIsOpen(false);
   const el = document.getElementById(id);
   if (el) {
     el.scrollIntoView({ behavior: 'smooth' });
@@ -38,6 +40,7 @@ const scrollToId = (id, setUserClicked, setActive) => (e) => {
 const Navbar = () => {
   const [active, setActive] = useState('a1');
   const [userClicked, setUserClicked] = useState(false);
+  const [isOpen, setIsOpen] = useState(false);
 
   useEffect(() => {
     const ids = navItems.map((i) => i.id);
@@ -58,22 +61,36 @@ const Navbar = () => {
 
     handleScroll();
     window.addEventListener('scroll', handleScroll, { passive: true });
-    window.addEventListener('resize', handleScroll);
+    const handleResize = () => {
+      handleScroll();
+      if (window.innerWidth > 768) {
+        setIsOpen(false);
+      }
+    };
+    window.addEventListener('resize', handleResize);
     return () => {
       window.removeEventListener('scroll', handleScroll);
-      window.removeEventListener('resize', handleScroll);
+      window.removeEventListener('resize', handleResize);
     };
   }, [userClicked]);
 
   return (
     <nav id="navbar">
       <h1 id="A2">MURUGAN M</h1>
-      <div id="nav-links">
+      <button 
+        className="mobile-menu-toggle"
+        onClick={() => setIsOpen(!isOpen)}
+        aria-label="Toggle navigation menu"
+        aria-expanded={isOpen}
+      >
+        {isOpen ? <FaTimes size={22} /> : <FaBars size={22} />}
+      </button>
+      <div id="nav-links" className={isOpen ? 'nav-active' : ''}>
         {navItems.map((item) => (
           <a
             key={item.id}
             href={`#${item.id}`}
-            onClick={scrollToId(item.id, setUserClicked, setActive)}
+            onClick={scrollToId(item.id, setUserClicked, setActive, setIsOpen)}
             className={active === item.id ? 'active' : ''}
             aria-current={active === item.id ? 'true' : 'false'}
           >
